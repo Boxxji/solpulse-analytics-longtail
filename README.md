@@ -15,6 +15,12 @@ Every screen, API payload, SVG embed, and generated brief displays **Data by Coi
 - **Embeddable Token 7d Sparkline Card SVG:** `GET /api/embed/token.svg?symbol=JUP`
 - **Health Check:** `GET /health`
 
+## Screenshots
+
+![SolPulse Live Solana Narrative Rotation & Mainnet RPC Telemetry Dashboard](docs/screenshots/solpulse-dashboard.png)
+
+![SolPulse Live Auto-Updating SVG Media Studio & 5-Post X Thread Generator](docs/screenshots/solpulse-embeds-and-brief.png)
+
 ## How CoinGecko API Is Used
 
 - **Solana Ecosystem Markets & 7d Sparklines (`/coins/markets?vs_currency=usd&ids=...&sparkline=true&price_change_percentage=24h`):** Pulls live USD prices, 24h returns, 24h trading volumes, market caps, and 7-day sparklines across 12 flagship Solana assets organized into 5 narrative sectors (**Solana DeFi**, **Liquid Staking (LST)**, **Solana Memes**, **DePIN & Infra**, and **Stablecoins & RWA**) plus the **SOL** benchmark.

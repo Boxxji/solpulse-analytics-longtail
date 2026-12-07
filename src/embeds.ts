@@ -59,7 +59,7 @@ export function renderPulseEmbedSvg(report: PulseAnalyticsReport): string {
   </defs>
   <rect width="760" height="340" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
   <text x="28" y="38" fill="#38bdf8" font-size="12" font-weight="700" letter-spacing="1.2">SOLPULSE · LIVE SOLANA NARRATIVE ROTATION</text>
-  <text x="28" y="64" fill="#f8fafc" font-size="20" font-weight="800">${esc(report.regimeHeadline.slice(0, 56))}</text>
+  <text x="28" y="64" fill="#f8fafc" font-size="17" font-weight="800">${esc(report.regimeHeadline.slice(0, 46))}</text>
   <rect x="556" y="20" width="176" height="44" rx="10" fill="#0f172a" stroke="#1e293b"/>
   <text x="570" y="39" fill="#94a3b8" font-size="11">SOL BENCHMARK</text>
   <text x="570" y="56" fill="#f8fafc" font-size="14" font-weight="700">${esc(formatPrice(report.solPriceUsd))} <tspan fill="${solColor}">${esc(formatPct(report.solChange24hPct))}</tspan></text>
